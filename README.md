@@ -1,6 +1,6 @@
 # 📖 Manga Upscaler
 
-![Manga Upscaler Preview](https://i.imgur.com/lzDX1qV.png)
+<img src="https://i.imgur.com/lzDX1qV.png" alt="Manga Upscaler Preview" width="600" max-width="100%">
 
 A high-performance, zero-dependency browser extension designed to dynamically upscale and sharpen manga panels in real-time for a crystal-clear reading experience. 
 
