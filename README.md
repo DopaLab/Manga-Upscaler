@@ -3,7 +3,7 @@
 
 **A small browser extension for clearer manga and webtoons.**
 
-[Download v2.3.0](https://github.com/DopaLab/Manga-Upscaler/raw/main/manga-upscaler-v2.3.0.zip) · Chrome / Edge / Brave · All processing happens on your device
+[Download v2.3.0](https://github.com/DopaLab/Manga-Upscaler/releases/download/v2.3.0/manga-upscaler-v2.3.0.zip) · Chrome / Edge / Brave · All processing happens on your device
 
 </div>
 
@@ -33,7 +33,7 @@ Same 780 × 665 compressed source, displayed at 1560 × 1330. Left is ordinary b
 
 ## Install
 
-1. [Download the extension ZIP](https://github.com/DopaLab/Manga-Upscaler/raw/main/manga-upscaler-v2.3.0.zip) and extract it to a permanent folder.
+1. [Download the extension ZIP](https://github.com/DopaLab/Manga-Upscaler/releases/download/v2.3.0/manga-upscaler-v2.3.0.zip) and extract it to a permanent folder.
 2. Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`), enable **Developer mode**, then choose **Load unpacked**.
 3. Select the folder containing `manifest.json`. Open a manga chapter and choose your enhancement engine.
 
